@@ -1,0 +1,12 @@
+timestamp, ip, event, user
+2025-09-01 10:00:00,192.168.1.100, Successful Login, user_admin
+2025-09-01 10:01:00,192.168.1.101, Failed Login Attempt, user_guest
+2025-09-01 10:02:00,192.168.1.101, Failed Login Attempt, user_guest
+2025-09-01 10:03:00,192.168.1.101, Failed Login Attempt, user_guest
+2025-09-01 10:04:00,192.168.1.101, Failed Login Attempt, user_guest
+2025-09-01 10:05:00,192.168.1.101, Failed Login Attempt, user_guest
+2025-09-01 10:06:00,192.168.1.102, Outbound Connection to Suspicious Domain (malicious.example.com), system
+2025-09-01 10:07:00,192.168.1.103, File Modification Detected (/etc/passwd), root
+2025-09-01 10:08:00,192.168.1.100, Successful Login, user_admin
+2025-09-01 10:09:00,8.8.8.8, Unusual High CPU Usage Alert, system
+2025-09-01 10:10:00,192.168.1.104, Registry Change Detected (HKLM\Software), user_dev
